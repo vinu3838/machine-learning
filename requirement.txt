@@ -1,0 +1,9 @@
+ipykernel
+numpy
+pandas
+seaborn
+matplotlib
+openpyxl
+scikit-learn
+statsmodels
+plotly
